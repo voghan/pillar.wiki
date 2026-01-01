@@ -1,5 +1,3 @@
-# Pillar AEM Project
-
 The Open Source library for building out Adobe Expereince Manager websites.
 
 ## Framework 
